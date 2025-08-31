@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="wrapprer">
+                <div class="img">
+                    <img src="./img/logo.svg" alt="logo" />
+                </div>
+                <form id="form" class="form" method="post">
+                    <div class="input-name">
+                        <label for="username">Логин</label>
+                        <input type="text" id="username" name="username" />
+                    </div>
+                    <div class="input-password">
+                        <label for="password">Пароль</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            maxlength="20"
+                        />
+                    </div>
+                    <button
+                        id="submitBtn"
+                        class="button"
+                        type="submit"
+                        disabled
+                    >
+                        Войти
+                    </button>
+                </form>
+            </div>
+        </div>
+        <script src="js/index.js"></script>
+    </body>
+</html>

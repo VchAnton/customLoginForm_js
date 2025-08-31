@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #c7b6ac;
+    font-family: "Lato", sans-serif;
+    color: white;
+}
+.container {
+    min-width: 320px;
+    padding-inline: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.wrapprer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e2af95;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding-inline: 15px;
+    width: clamp(300px, 30%, 600px);
+}
+
+.img {
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+    width: 100%;
+}
+.form label {
+    margin-top: 10px;
+}
+.form input {
+    width: 100%;
+    color: white;
+    border: 1px solid #875841;
+    background-color: #e15b191a;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+}
+
+.form input:focus {
+    outline: 1px solid #e15b19;
+    /* border: none; */
+    box-shadow: 0 0 5px #e15b1980;
+}
+
+.button {
+    margin-top: 20px;
+    background-color: #e15b19;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 8px;
+}
+
+.send-messege {
+    margin: 20px;
+}
+
+.button:hover {
+    background-color: #e15b19cc;
+}
+
+.button:disabled {
+    background-color: #e15b1940;
+    cursor: not-allowed;
+    color: #ffffff80;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+}
+.links a {
+    color: #e15b19cc;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: color 0.3s;
+}
+.links a:hover {
+    color: #ff6200;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+    display: block;
+}
+
+.input-name.error input:focus,
+.input-password.error input:focus {
+    outline: 1px solid #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.input-name,
+.input-password {
+    margin-bottom: 15px;
+    position: relative;
+}
